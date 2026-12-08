@@ -1,71 +1,104 @@
 # Trotsky Ray
 
-**Full-Stack Software Engineer at Universidad UNE**
+**Full-Stack Software Engineer · Web Platforms & Business Systems**
 
-I build software for higher education on both sides of the admissions process. I work on public websites where prospective students explore programs, estimate tuition, and start enrollment, as well as internal tools for the teams that manage campaigns, review applications, and report on outcomes.
+I build web applications that connect user-facing experiences with business operations. At Universidad UNE, I work on public education platforms, enrollment systems, internal management tools, and analytics solutions.
 
-**Core stack:** Astro, Next.js, React, TypeScript, Python, FastAPI, PostgreSQL
+My engineering focus includes maintainable frontend architectures, backend services, data-driven workflows, and reliable integrations.
 
-## Featured Projects
+[Selected Work](#selected-work) · [Additional Projects](#additional-projects) · [Technical Stack](#technical-stack)
 
-### Universidad UNE — Institutional Website
+## Engineering Focus
 
-The university’s main website brings academic offerings, campus information, and admissions together. The migration from Odoo Website Builder to Astro gave the team more control over page templates, content structure, and performance.
+| Area | Focus |
+| :--- | :--- |
+| Frontend | Component-based architectures, responsive interfaces, interactive forms |
+| Backend | REST APIs, data validation, persistence, background processing |
+| Business Systems | Operational workflows, admissions, reporting, business rules |
+| Integrations & Quality | External APIs, workflow automation, typed API contracts, end-to-end testing |
 
-- A responsive catalog covers multiple education levels and helps visitors find programs, explore campuses, and reach the appropriate admissions form.
-- On-demand PDF generation lets visitors download study plans from the program pages.
-- Shared layouts support consistent navigation, metadata, and presentation across campus and program pages.
-
-**Stack:** Astro, TypeScript, Tailwind CSS, pdf-lib  
-**Live site:** [universidad-une.com](https://www.universidad-une.com/)
-
-### Licenciaturas UNE
-
-A dedicated site for exploring degree programs by academic area. Prospective students can move from a broad field of interest to a specific program, review its curriculum, and estimate tuition before contacting an advisor.
-
-- **Catalog-driven pages:** Astro generates individual program pages from structured catalog data and shared templates. Program pages display semester or four-month terms according to the selected study plan.
-- **Study-plan downloads:** The browser generates a PDF from the selected curriculum, including courses and credits, without requiring visitors to submit contact details.
-- **Scholarship calculator:** A guided form uses published tuition and eligibility rules to estimate costs by program, campus, study mode, and schedule. The selected scenario carries over into the WhatsApp inquiry so an advisor can review it.
-- **End-to-end coverage:** Playwright tests cover key interactions such as the scholarship calculator.
-
-**Stack:** Astro, React, TypeScript, Tailwind CSS, pdf-lib, Playwright
-
-### UNE En Línea — Online Programs & Enrollment
-
-A public site for exploring UNE’s online programs, downloading study plans, and submitting enrollment requests.
-
-- **Enrollment delivery:** A Node.js service validates requests and stores them in SQLite before a background worker delivers them to Google Forms through Apps Script. The worker retries failed deliveries without asking the applicant to fill out the form again.
-- **In preview:** A graduate employability survey uses branching questions and connects to SPARK for reporting.
-
-**Stack:** Astro, Tailwind CSS, Node.js, SQLite, Google Apps Script  
-**Live site:** [une-enlinea.com](https://www.une-enlinea.com/)
+## Selected Work
 
 ### SPARK — Marketing Operations & Analytics
 
-An internal workspace where university teams plan campaigns, coordinate events, and review results alongside their day-to-day work.
+*Internal business platform · Full-stack development*
 
-- **Campaigns and events:** Teams track budgets, manage public event registrations, and review scan activity from dynamic QR codes.
-- **Operational workflows:** Kanban boards organize tasks and tickets, with category-specific forms and approval steps for requests that need review.
-- **Analytics:** The graduate survey module provides filters and charts. Acquisition-cost reporting breaks results down by campus and month and exports detailed Excel workbooks.
+A centralized workspace for university teams to manage marketing campaigns, coordinate events, organize operational tasks, and analyze results.
 
-**Stack:** Next.js, React, TypeScript, FastAPI, PostgreSQL
+**Engineering highlights**
+
+- Campaign budgets, event registrations, and dynamic QR code scan tracking.
+- Kanban-based task and ticket workflows with category-specific forms and approval steps.
+- Graduate survey analytics and acquisition-cost reporting by campus and month, with Excel exports.
+
+**Stack:** Next.js · React · TypeScript · FastAPI · PostgreSQL
+
+---
 
 ### UNE Commercial Management System
 
-An internal system for admissions teams to manage program availability, tuition, and scholarships alongside enrollment and advisor performance.
+*Internal admissions platform · Full-stack development*
 
-- **Enrollment review:** Staff can review submissions flagged as possible duplicates, validate records, and track progress by campus and reporting period.
-- **Targets and commissions:** The system tracks campus and advisor targets, applies commission rules, and preserves commission results when a month closes.
-- **Reporting:** Individual advisor evaluations feed campus-level PDF reports, while a Meta Ads integration groups campaign conversations by campus and month.
-- **API contracts:** FastAPI exposes catalog data, and OpenAPI-generated frontend types help keep the Next.js client aligned with the backend.
+A business system that connects academic catalogs, tuition and scholarship rules, enrollment management, and advisor performance.
 
-**Stack:** Next.js, TypeScript, TanStack Query, FastAPI, PostgreSQL, SQLAlchemy, Alembic
+**Engineering highlights**
+
+- Enrollment validation and review of potential duplicate submissions, with campus and period tracking.
+- Target and commission workflows that preserve calculated commission results after monthly closure.
+- Campus-level PDF reporting and Meta Ads integration for campaign conversation analysis.
+- OpenAPI-generated frontend types to align the Next.js client with FastAPI contracts.
+
+**Stack:** Next.js · TypeScript · TanStack Query · FastAPI · PostgreSQL · SQLAlchemy · Alembic
+
+---
+
+### Licenciaturas UNE
+
+*Public-facing platform · Academic discovery & admissions*
+
+A degree exploration platform that allows prospective students to review academic programs, download curricula, and estimate tuition before contacting an advisor.
+
+
+**Engineering highlights**
+
+- Catalog-driven program pages using structured data and reusable Astro templates, supporting semester and four-month study plans.
+- Client-side curriculum PDF generation without requiring contact information.
+- Scholarship and tuition estimation based on program, campus, study mode, and schedule, with contextual WhatsApp inquiries.
+- Playwright end-to-end tests for critical interactions, including the scholarship calculator.
+
+**Stack:** Astro · React · TypeScript · Tailwind CSS · pdf-lib · Playwright
+
+## Additional Projects
+
+### Universidad UNE — Institutional Website
+
+Migration from Odoo Website Builder to Astro, providing greater control over page templates, content structure, and performance. Includes a responsive academic catalog, reusable campus and program layouts, and on-demand study-plan PDFs.
+
+**Stack:** Astro · TypeScript · Tailwind CSS · pdf-lib  
+[Live website](https://www.universidad-une.com/)
+
+### UNE En Línea — Online Programs & Enrollment
+
+An online education platform with a reliable enrollment delivery workflow: a Node.js service validates and persists requests in SQLite before a background worker sends them to Google Forms through Apps Script. Failed deliveries can be retried without requiring applicants to resubmit their information.
+
+A branching graduate employability survey connected to SPARK is currently in preview.
+
+**Stack:** Astro · Tailwind CSS · Node.js · SQLite · Google Apps Script  
+[Live website](https://www.une-enlinea.com/)
 
 ### Liceo UNE
 
-A responsive site for exploring Liceo UNE’s disciplines, meeting its instructors, and browsing event coverage.
+A responsive platform featuring an instructor directory, contact information, and event galleries with filtering, keyboard and touch navigation, photo downloads, and integrated video playback.
 
-- A faculty directory and redesigned contact page help visitors find instructors, disciplines, and directions.
-- Event galleries support filtering, keyboard and touch navigation, and photo downloads. Video playback uses a React-based player within Astro pages.
+**Stack:** Astro · React · TypeScript · Tailwind CSS · Video.js
 
-**Stack:** Astro, React, TypeScript, Tailwind CSS, Video.js
+## Technical Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| Languages | TypeScript, Python |
+| Frontend | Astro, Next.js, React, Tailwind CSS, TanStack Query |
+| Backend | FastAPI, Node.js, Google Apps Script |
+| Databases & ORM | PostgreSQL, SQLite, SQLAlchemy, Alembic |
+| Testing & API contracts | Playwright, OpenAPI |
+| Document generation & media | pdf-lib, Video.js |
