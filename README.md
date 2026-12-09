@@ -96,7 +96,7 @@ A responsive platform featuring an instructor directory, contact information, an
 
 | Category | Technologies |
 | :--- | :--- |
-| Languages | TypeScript, Python |
+| Languages | TypeScript, Python, Java, Kotlin |
 | Frontend | Astro, Next.js, React, Tailwind CSS, TanStack Query |
 | Backend | FastAPI, Node.js, Google Apps Script |
 | Databases & ORM | PostgreSQL, SQLite, SQLAlchemy, Alembic |
